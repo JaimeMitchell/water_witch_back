@@ -9,7 +9,7 @@ itsdangerous==1.1.0
 Jinja2==2.11.3
 Mako==1.1.4
 MarkupSafe==1.1.1
-psycopg2-binary==2.9.4
+psycopg2-binary==2.9.11
 python-dotenv==0.15.0
 python-editor==1.0.4
 six==1.15.0
